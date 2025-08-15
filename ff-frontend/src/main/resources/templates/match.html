@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<h1>Match ID: <span th:text="${matchData.matchId}"></span></h1>
+<p>Date: <span th:text="${matchData.date}"></span></p>
+
+<table>
+    <tr>
+        <th>Stats</th>
+        <th>Team A</th>
+        <th>Team B</th>
+    </tr>
+    <tr>
+        <td>Goals</td>
+        <td th:text="${matchData.stats.teamA.goals}"></td>
+        <td th:text="${matchData.stats.teamB.goals}"></td>
+    </tr>
+    <tr>
+        <td>Possession</td>
+        <td th:text="${matchData.stats.teamA.possession}"></td>
+        <td th:text="${matchData.stats.teamB.possession}"></td>
+    </tr>
+    <tr>
+        <td>Passes</td>
+        <td th:text="${matchData.stats.teamA.passes}"></td>
+        <td th:text="${matchData.stats.teamB.passes}"></td>
+    </tr>
+    <tr>
+        <td>Shots</td>
+        <td th:text="${matchData.stats.teamA.shots}"></td>
+        <td th:text="${matchData.stats.teamB.shots}"></td>
+    </tr>
+    <tr>
+        <td>Shots on Target</td>
+        <td th:text="${matchData.stats.teamA.shotsOnTarget}"></td>
+        <td th:text="${matchData.stats.teamB.shotsOnTarget}"></td>
+    </tr>
+    <tr>
+        <td>Corners</td>
+        <td th:text="${matchData.stats.teamA.corners}"></td>
+        <td th:text="${matchData.stats.teamB.corners}"></td>
+    </tr>
+</table>
+</body>
+</html>

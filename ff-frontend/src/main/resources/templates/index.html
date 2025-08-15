@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Enter Match ID</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<h1>Enter Match ID</h1>
+<form action="/match" method="get">
+    <label for="matchId">Match ID:</label>
+    <input type="text" id="matchId" name="matchId" required>
+    <button type="submit">Get Match Stats</button>
+</form>
+</body>
+</html>
